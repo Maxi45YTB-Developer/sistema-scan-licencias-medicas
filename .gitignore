@@ -1,0 +1,111 @@
+# Archivos de credenciales y configuración sensible
+credentials.json
+token.json
+drive_config.json
+drive_local_config.txt
+
+# Archivos de backup
+*.backup*
+*.backup_*
+
+# Datos y archivos generados
+*.xlsx
+*.xls
+*.csv
+documentos_convertidos/
+imagenes_extraidas/
+temp/
+base_datos_excel/
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Entornos virtuales
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Archivos de debug específicos del proyecto
+debug_*.py
+test_*.py
+diagnostico_*.py
+verificar_*.py
+ver_*.py
+limpiar_*.py
+corregir_*.py
+arreglar_*.py
+resumen_*.py
+solucion_*.py
+fix_*.py
+parche_*.py
+
+# Archivos markdown de proceso
+BUG_*.md
+SOLUCION_*.md
+ERROR_*.md
+CORRECCION_*.md
+ERRORES_*.md
+MEJORAS_*.md
+SINCRONIZACION_*.md
+PROCESAMIENTO_*.md
+
+# Archivos de configuración específicos
+main.py.backup_*
+main_backup*.py
+main_debug.py
+main_fixed.py
+main_simple_funcional.py
+config_corregido.py
+
+# Carpetas organizadas
+organized/
+scripts/
+docs/
+Excel/
+
+# Archivos .bat de configuración local
+instalar_*.bat
+ejecutar_drive_local.bat
+configurar_drive_local.bat
+verificar_instalacion.bat
